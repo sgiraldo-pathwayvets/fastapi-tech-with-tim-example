@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+library.db
+library.db-shm
+library.db-wal
+data/*.db
+data/*.db-shm
+data/*.db-wal
